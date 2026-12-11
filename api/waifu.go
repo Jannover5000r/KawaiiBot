@@ -10,7 +10,7 @@ import (
 )
 
 const (
-	waifuBaseURL = "https://api.waifu.im/images"
+	waifuBaseURL = "https://api.waifu.best/images"
 )
 
 // WaifuClient represents the Waifu.im API client
@@ -168,4 +168,3 @@ func (c *WaifuClient) DownloadWaifuImage(imageURL string) ([]byte, error) {
 
 	return data, nil
 }
-
